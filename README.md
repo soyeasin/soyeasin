@@ -5,6 +5,8 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=soyeasin" alt="soyeasin" /></a> </p>
 
+- 🔭 I’m currently working on Freelancer
+
 - 🌱 I’m currently learning **HTML5, CSS3, JavaScript, jQuery, Bootstrap, Mysql, PHP, Wordpress**
 
 - 💬 Ask me about **Web Design, Web Development, Wordpress Development, Web Application**
